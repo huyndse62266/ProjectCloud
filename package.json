@@ -8,7 +8,15 @@
     "node_modules"
   ],
   "devDependencies": {
-    "generator-jhipster": "6.0.1"
+    "generator-jhipster": "^9.5.0"
+  },
+  "overrides": {
+    "@simple-git/argv-parser": ">=2.0.1",
+    "fast-xml-parser": ">=5.12.1",
+    "glob": ">=14.0.6",
+    "minimatch": ">=11.0.8",
+    "simple-git": ">=4.0.1",
+    "tar": ">=8.0.2"
   },
   "engines": {
     "node": ">=8.9.0"
